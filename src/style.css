@@ -1,0 +1,112 @@
+body {
+  margin: auto;
+  padding: 0px;
+  margin: 0px;
+}
+h1 {
+  height: 80px;
+  background-color: rgb(10, 3, 45);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  color: aliceblue;
+}
+
+.choice {
+  width: 165px;
+  height: 165px;
+  margin: 15px;
+  /* align-items: center; */
+  padding: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* .choice:hover {
+  opacity: 0.7;
+  cursor: pointer;
+  border-radius: 50%;
+  background-color: black;
+} */
+img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+#rock:hover {
+  background-color: rgba(206, 10, 220, 0.473);
+  opacity: 0.7;
+  cursor: pointer;
+  border-radius: 50%;
+  /* background-color: black; */
+}
+#paper:hover {
+  background-color: rgba(10, 83, 220, 0.473);
+  opacity: 0.7;
+  cursor: pointer;
+  border-radius: 50%;
+  /* background-color: black; */
+}
+#seissor:hover {
+  background-color: rgba(247, 48, 204, 0.514);
+  opacity: 0.7;
+  cursor: pointer;
+  border-radius: 50%;
+  /* background-color: black; */
+}
+.choices {
+  display: flex;
+  justify-content: center;
+  margin-top: 2rem;
+  align-items: center;
+  gap: 3rem;
+}
+.choice-text {
+  margin-top: 4px;
+  /* align-items: center; */
+  justify-content: center;
+  display: flex;
+  gap: 200px;
+  /* background-color: pink; */
+}
+.text {
+  font-size: large;
+  font-family: sans-serif;
+  font-weight: 600;
+}
+.score-board {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  text-align: center;
+  gap: 2rem;
+}
+.score {
+  margin-top: 30px;
+  /* display: flex; */
+  /* border: 1px solid violet; */
+  font-family: sans-serif;
+  font-size: 1rem;
+  font-style: oblique;
+  font-weight: 600;
+  /* padding: 3px; */
+}
+#user-score,
+#comp-score {
+  font-size: 3rem;
+  margin: 0px;
+}
+.msg-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.msg {
+  border-radius: 1rem;
+  background-color: black;
+  color: #fff;
+  font-family: sans-serif;
+  font-weight: 600;
+  padding: 1rem;
+}
